@@ -21,4 +21,4 @@ def is_anagram(s: str, t: str) -> bool:
             
     return True
 
-print(is_anagram("flower","lowfer"))
+print(is_anagram("flower","lowfer"))    
