@@ -15,3 +15,6 @@ def top_k_frequent(nums: list[int], k: int) -> list[int]:
                 return result
 
     return result
+
+
+print(top_k_frequent([1,1,2,3,3,4],2))
