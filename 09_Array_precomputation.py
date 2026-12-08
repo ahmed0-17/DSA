@@ -15,3 +15,7 @@ def product_except_self(nums: list[int]) -> list[int]:
         suffix *= nums[i]
         
     return result
+
+
+print([1,2,3,4])
+print(product_except_self([1,2,3,4]))
