@@ -15,3 +15,6 @@ def longest_consecutive(nums: list[int]) -> int:
                 longest = streak
 
     return longest
+
+
+print(longest_consecutive([3,6,7,9,8]))
