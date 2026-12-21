@@ -1,17 +1,14 @@
-def two_sum(nums, target):
-   
-    seen = {}
-    
-    for current_index, num in enumerate(nums):
-        complement = target - num
- 
-        if complement in seen:
-            return [seen[complement], current_index]
+def two_sum(nums:list[int],target:int)->list[int]:
+    seen={}
+    for index,num in enumerate(nums):
+        compliment=target-num
+        if compliment in seen:
+            return[seen[compliment],index]
         
-        seen[num] = current_index
+        seen[num]=index
         
     return []
 
 
-print(two_sum([2,3,4,6],10))
 
+# print(two_sum([4,5,7,18],22))    
