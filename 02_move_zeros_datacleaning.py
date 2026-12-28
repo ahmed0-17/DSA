@@ -14,4 +14,4 @@ def move_zeroes(nums: list[int]) -> None:
         write_index += 1
     return nums
 
-# print(move_zeroes([1,0,5,6,0,5,4]))
+print(move_zeroes([1,0,5,6,0,5,4]))

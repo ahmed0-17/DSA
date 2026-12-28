@@ -14,3 +14,8 @@ def subarray_sum(nums: list[int], k: int) -> int:
         seen[prefix_sum] = seen.get(prefix_sum, 0) + 1
 
     return count
+
+
+
+
+print(subarray_sum([1,2,3,4],9))

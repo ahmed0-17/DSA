@@ -6,3 +6,6 @@ def contains_duplicate(nums: list[int]) -> bool:
             return True  
         seen.add(num)
     return False  
+
+
+# print(contains_duplicate("ali"))
