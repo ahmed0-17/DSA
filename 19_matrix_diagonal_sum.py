@@ -1,4 +1,7 @@
 def diagonal_sum(mat: list[list[int]]) -> int:
+    if not mat or not mat[0]:
+     return 0
+ 
     n = len(mat)
     total = 0
 
