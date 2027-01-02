@@ -30,3 +30,14 @@ def spiral_order(matrix: list[list[int]]) -> list[int]:
             left += 1
 
     return result
+
+
+
+
+print(spiral_order([[1,3,5],[7,9,11],[13,15,17]]))
+
+
+
+
+
+ 
